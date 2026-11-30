@@ -3,8 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|c:\\users\\danir\\onedrive\\desktop\\proyectohotel_danielr_ivan\\proyectohotel_danielr_ivan_\\hotel_gestionhabitaciones\\hotel_gestionhabitaciones\\basededatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|solutionrelative:hotel_gestionhabitaciones\\basededatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|c:\\users\\danir\\onedrive\\desktop\\proyectohotel_danielr_ivan\\proyectohotel_danielr_ivan_\\hotel_gestionhabitaciones\\hotel_gestionhabitaciones\\imagenes\\logo.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|solutionrelative:hotel_gestionhabitaciones\\imagenes\\logo.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|c:\\users\\danir\\onedrive\\desktop\\proyectohotel_danielr_ivan\\proyectohotel_danielr_ivan_\\hotel_gestionhabitaciones\\hotel_gestionhabitaciones\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
@@ -22,24 +22,31 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
             },
             {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "BasedeDatos.cs",
-              "DocumentMoniker": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\BasedeDatos.cs",
-              "RelativeDocumentMoniker": "Hotel_GestionHabitaciones\\BasedeDatos.cs",
-              "ToolTip": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\BasedeDatos.cs",
-              "RelativeToolTip": "Hotel_GestionHabitaciones\\BasedeDatos.cs",
-              "ViewState": "AgIAABcAAAAAAAAAAAAgwAkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-13T11:12:16.004Z",
-              "EditorCaption": ""
+              "Title": "logo.png - PNG [256x256, 32 bits, PNG]",
+              "DocumentMoniker": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\Imagenes\\logo.png",
+              "RelativeDocumentMoniker": "Hotel_GestionHabitaciones\\Imagenes\\logo.png",
+              "ToolTip": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\Imagenes\\logo.png - PNG [256x256, 32 bits, PNG]",
+              "RelativeToolTip": "Hotel_GestionHabitaciones\\Imagenes\\logo.png - PNG [256x256, 32 bits, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-11-28T13:47:20.069Z",
+              "EditorCaption": " - PNG [256x256, 32 bits, PNG]"
             },
             {
               "$type": "Document",

@@ -1,30 +1,32 @@
-﻿<Application x:Class="Hotel_GestionHabitaciones.App"
+﻿<!--
+    App.xaml: es el punto de arranque de la aplicacion de gestion.
+    StartupUri dice cual es la primera ventana que se abre. Ponemos el login
+    porque no queremos que nadie entre a gestionar el hotel sin usuario.
+-->
+<Application x:Class="Hotel_GestionHabitaciones.App"
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-             StartupUri="MainWindow.xaml">
+             StartupUri="Views/LoginWindow.xaml">
     <Application.Resources>
 
-        <!-- Estilos comunes: margenes iguales en toda la aplicacion -->
+        <!-- Estilos comunes para no repetir el mismo Margin en cada control.
+             Al poner solo TargetType (sin x:Key) se aplican solos a TODOS
+             los controles de ese tipo de toda la aplicacion. -->
         <Style TargetType="Button">
             <Setter Property="Margin" Value="0,0,6,6"/>
-            <Setter Property="Padding" Value="10,5"/>
+            <Setter Property="Padding" Value="10,4"/>
         </Style>
 
         <Style TargetType="TextBox">
-            <Setter Property="Margin" Value="0,0,0,8"/>
+            <Setter Property="Margin" Value="0,0,0,6"/>
         </Style>
 
         <Style TargetType="ComboBox">
-            <Setter Property="Margin" Value="0,0,0,8"/>
+            <Setter Property="Margin" Value="0,0,0,6"/>
         </Style>
 
         <Style TargetType="DatePicker">
-            <Setter Property="Margin" Value="0,0,0,8"/>
-        </Style>
-
-        <Style TargetType="GroupBox">
-            <Setter Property="Margin" Value="0,0,0,10"/>
-            <Setter Property="Padding" Value="8"/>
+            <Setter Property="Margin" Value="0,0,0,6"/>
         </Style>
 
     </Application.Resources>
