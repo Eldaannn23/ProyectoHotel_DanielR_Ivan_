@@ -12,6 +12,7 @@
         <!-- Estilos comunes para no repetir el mismo Margin en cada control.
              Al poner solo TargetType (sin x:Key) se aplican solos a TODOS
              los controles de ese tipo de toda la aplicacion. -->
+        
         <Style TargetType="Button">
             <Setter Property="Margin" Value="0,0,6,6"/>
             <Setter Property="Padding" Value="10,4"/>

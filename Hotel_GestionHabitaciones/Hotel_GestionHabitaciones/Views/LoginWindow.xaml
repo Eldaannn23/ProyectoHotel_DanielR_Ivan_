@@ -1,0 +1,47 @@
+﻿<!--
+    VENTANA DE LOGIN. Es la primera que se abre (StartupUri en App.xaml).
+    El PasswordBox es el unico control que no se puede enlazar con Binding:
+    WPF no deja por seguridad, para que la contraseña no este en una propiedad
+    a la vista. Por eso esta ventana si tiene codigo en el .xaml.cs.
+-->
+<Window x:Class="Hotel_GestionHabitaciones.Views.LoginWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Hotel - Iniciar sesión"
+        Height="380" Width="340"
+        ResizeMode="NoResize"
+        WindowStartupLocation="CenterScreen">
+
+    <!-- Grid con dos filas: arriba la cabecera azul y abajo el formulario -->
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="100"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Border para hacer la franja azul de arriba con el logo -->
+        <Border Grid.Row="0" Background="SteelBlue">
+            <StackPanel VerticalAlignment="Center">
+                <Image Source="/Imagenes/logo.png" Height="50"/>
+                <TextBlock Text="HOTEL - GESTIÓN" Foreground="White" FontSize="16"
+                           HorizontalAlignment="Center" Margin="0,5,0,0"/>
+            </StackPanel>
+        </Border>
+
+        <StackPanel Grid.Row="1" Margin="30,15">
+            <!-- Target une la etiqueta con su caja: con Alt+U se pone el foco en el usuario
+                 (la _ delante de la letra es la tecla de acceso rapido) -->
+            <Label Content="_Usuario:" Target="{Binding ElementName=txtUsuario}"/>
+            <TextBox x:Name="txtUsuario"/>
+
+            <Label Content="_Contraseña:" Target="{Binding ElementName=txtPassword}"/>
+            <PasswordBox x:Name="txtPassword" Margin="0,0,0,12"/>
+
+            <!-- IsDefault="True" = el boton tambien se pulsa con la tecla Enter -->
+            <Button Content="Entrar" IsDefault="True" Click="Entrar_Click" Margin="0"/>
+
+            <!-- Aqui sale el mensaje de error en rojo si el login falla -->
+            <TextBlock x:Name="txtError" Foreground="Red" TextWrapping="Wrap" Margin="0,8,0,0"/>
+        </StackPanel>
+    </Grid>
+</Window>

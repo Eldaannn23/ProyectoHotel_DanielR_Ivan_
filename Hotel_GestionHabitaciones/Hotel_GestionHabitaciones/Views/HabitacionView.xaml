@@ -1,0 +1,83 @@
+﻿<!--
+    VENTANA DE HABITACIONES. Igual que la ClienteView del VideoClub:
+    arriba el titulo, en medio la tabla y abajo el formulario con los botones.
+    No tiene ningun x:Name: todo va por Binding al HabitacionViewModel.
+-->
+<Window x:Class="Hotel_GestionHabitaciones.Views.HabitacionView"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Gestión de habitaciones"
+        Height="560" Width="760"
+        WindowStartupLocation="CenterOwner">
+
+    <Grid Margin="15">
+        <!-- Auto = lo que ocupe el contenido. * = todo lo que sobre (la tabla crece) -->
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Text="HABITACIONES" FontSize="22" FontWeight="Bold"
+                   HorizontalAlignment="Center" Margin="0,0,0,10"/>
+
+        <GroupBox Grid.Row="1" Header="Listado de habitaciones" Margin="0,0,0,10">
+            <!-- ItemsSource = de donde salen las filas.
+                 SelectedItem TwoWay = al pinchar una fila se guarda en HabitacionSeleccionada,
+                 y si el ViewModel cambia HabitacionSeleccionada la tabla tambien se entera.
+                 IsReadOnly = no se edita en la tabla, se edita en el formulario de abajo. -->
+            <DataGrid ItemsSource="{Binding Habitaciones}"
+                      SelectedItem="{Binding HabitacionSeleccionada, Mode=TwoWay}"
+                      AutoGenerateColumns="False" IsReadOnly="True" SelectionMode="Single"
+                      AlternatingRowBackground="#F0F8FF">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Número" Binding="{Binding Numero}" Width="*"/>
+                    <DataGridTextColumn Header="Tipo" Binding="{Binding Tipo}" Width="*"/>
+                    <DataGridTextColumn Header="Precio/noche (€)" Binding="{Binding Precio}" Width="*"/>
+                    <DataGridTextColumn Header="Estado" Binding="{Binding Estado}" Width="*"/>
+                </DataGrid.Columns>
+            </DataGrid>
+        </GroupBox>
+
+        <GroupBox Grid.Row="2" Header="Datos de la habitación">
+            <Grid Margin="10">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="110"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="90"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+
+                <!-- Todos los campos apuntan a HabitacionSeleccionada.Propiedad.
+                     Mode=TwoWay: lo que se escribe pasa al objeto y al reves. -->
+                <Label Grid.Row="0" Grid.Column="0" Content="Número:"/>
+                <TextBox Grid.Row="0" Grid.Column="1" Text="{Binding HabitacionSeleccionada.Numero, Mode=TwoWay}"/>
+
+                <Label Grid.Row="0" Grid.Column="2" Content="Tipo:"/>
+                <ComboBox Grid.Row="0" Grid.Column="3" ItemsSource="{Binding Tipos}"
+                          SelectedItem="{Binding HabitacionSeleccionada.Tipo, Mode=TwoWay}"/>
+
+                <Label Grid.Row="1" Grid.Column="0" Content="Precio/noche:"/>
+                <TextBox Grid.Row="1" Grid.Column="1" Text="{Binding HabitacionSeleccionada.Precio, Mode=TwoWay}"/>
+
+                <!-- ListBox para elegir el estado (es uno de los controles que pide el enunciado) -->
+                <Label Grid.Row="1" Grid.Column="2" Content="Estado:"/>
+                <ListBox Grid.Row="1" Grid.Column="3" Grid.RowSpan="2" Height="62"
+                         ItemsSource="{Binding Estados}"
+                         SelectedItem="{Binding HabitacionSeleccionada.Estado, Mode=TwoWay}"/>
+
+                <StackPanel Grid.Row="2" Grid.Column="0" Grid.ColumnSpan="2"
+                            Orientation="Horizontal" Margin="0,10,0,0">
+                    <Button Content="Nuevo" Width="80" Command="{Binding NuevoCommand}"/>
+                    <Button Content="Guardar" Width="80" Command="{Binding GuardarCommand}"/>
+                    <Button Content="Eliminar" Width="80" Command="{Binding EliminarCommand}"/>
+                </StackPanel>
+            </Grid>
+        </GroupBox>
+    </Grid>
+</Window>

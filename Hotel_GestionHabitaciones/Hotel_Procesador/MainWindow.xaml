@@ -1,0 +1,73 @@
+﻿<!--
+    VENTANA DEL PROCESADOR (no es un CRUD). Dos pestañas:
+     - Registro de peticiones: DataGrid con el historial y el detalle de la fila elegida.
+     - Acerca de / Autores.
+-->
+<Window x:Class="Hotel_Procesador.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Hotel - Procesador de peticiones"
+        Height="560" Width="880"
+        WindowStartupLocation="CenterScreen">
+
+    <DockPanel>
+        <!-- Cabecera -->
+        <Border DockPanel.Dock="Top" Background="DarkSlateGray" Height="55">
+            <TextBlock Text="HOTEL - PROCESADOR DE PETICIONES" Foreground="White" FontSize="20"
+                       VerticalAlignment="Center" Margin="15,0"/>
+        </Border>
+
+        <!-- Barra de estado de abajo: la cambia el hilo de la tuberia usando el Dispatcher -->
+        <Border DockPanel.Dock="Bottom" Background="#EEEEEE" Padding="10,5">
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="Servidor: " FontWeight="Bold"/>
+                <TextBlock Text="{Binding EstadoServidor}"/>
+            </StackPanel>
+        </Border>
+
+        <TabControl Margin="10">
+
+            <TabItem Header="Registro de peticiones">
+                <Grid Margin="10">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+
+                    <DataGrid Grid.Row="0" ItemsSource="{Binding Registro}"
+                              SelectedItem="{Binding Seleccionada, Mode=TwoWay}"
+                              AutoGenerateColumns="False" IsReadOnly="True" SelectionMode="Single">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="ID petición" Binding="{Binding IdPeticion}" Width="*"/>
+                            <DataGridTextColumn Header="Fecha y hora" Binding="{Binding FechaHora, StringFormat='dd/MM/yyyy HH:mm:ss'}" Width="140"/>
+                            <DataGridTextColumn Header="Operación" Binding="{Binding TipoOperacion}" Width="*"/>
+                            <DataGridTextColumn Header="Estado final" Binding="{Binding EstadoFinal}" Width="*"/>
+                            <DataGridTextColumn Header="Error técnico" Binding="{Binding ErrorTecnico}" Width="2*"/>
+                        </DataGrid.Columns>
+                    </DataGrid>
+
+                    <!-- Detalle: Binding a Seleccionada.Propiedad. Si no hay fila elegida
+                         no se ve nada (no da error, el Binding se queda vacio). -->
+                    <GroupBox Grid.Row="1" Header="Detalle de la petición seleccionada" Margin="0,10,0,0" Padding="8">
+                        <StackPanel>
+                            <TextBlock Text="{Binding Seleccionada.EstadoFinal}" FontWeight="Bold"/>
+                            <TextBlock Text="{Binding Seleccionada.Detalle}" TextWrapping="Wrap"/>
+                            <TextBlock Text="{Binding Seleccionada.ErrorTecnico}" TextWrapping="Wrap" Foreground="Red"/>
+                        </StackPanel>
+                    </GroupBox>
+                </Grid>
+            </TabItem>
+
+            <TabItem Header="Acerca de / Autores">
+                <StackPanel Margin="30">
+                    <TextBlock Text="Hotel - Procesador de peticiones" FontSize="20" FontWeight="Bold" Margin="0,0,0,15"/>
+                    <TextBlock Text="Integrantes: Daniel Redondo e Iván Segura" Margin="0,0,0,6"/>
+                    <TextBlock Text="Fecha de creación: noviembre de 2026" Margin="0,0,0,6"/>
+                    <TextBlock Text="Versión: 1.0" Margin="0,0,0,6"/>
+                    <TextBlock Text="2º DAM - Desafío PSP y DIN"/>
+                </StackPanel>
+            </TabItem>
+
+        </TabControl>
+    </DockPanel>
+</Window>

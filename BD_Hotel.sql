@@ -72,7 +72,6 @@ CREATE TABLE Historial (
         ON DELETE RESTRICT
 );
 
-
 USE Hotel;
 
 -- 1. Insertar clientes
@@ -85,7 +84,6 @@ INSERT INTO Clientes (dni, nombre, apellidos, telefono, email) VALUES
 ('67890123F', 'Andrea', 'Romero Diaz', '600666777', 'andrea@gmail.com'),
 ('78901234G', 'Pablo', 'Torres Moreno', '600777888', 'pablo@gmail.com'),
 ('89012345H', 'Lucia', 'Navarro Sanchez', '600888999', 'lucia@gmail.com');
-
 
 -- 2. Insertar habitaciones
 INSERT INTO Habitaciones (numero, tipo, precio, estado) VALUES

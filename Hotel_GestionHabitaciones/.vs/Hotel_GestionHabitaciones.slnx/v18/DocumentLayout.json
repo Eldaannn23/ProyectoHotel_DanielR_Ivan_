@@ -3,38 +3,6 @@
   "WorkspaceRootPath": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|c:\\users\\danir\\onedrive\\desktop\\proyectohotel_danielr_ivan\\proyectohotel_danielr_ivan_\\hotel_gestionhabitaciones\\hotel_gestionhabitaciones\\views\\reservaview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|solutionrelative:hotel_gestionhabitaciones\\views\\reservaview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|c:\\users\\danir\\onedrive\\desktop\\proyectohotel_danielr_ivan\\proyectohotel_danielr_ivan_\\hotel_gestionhabitaciones\\hotel_gestionhabitaciones\\viewmodels\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|solutionrelative:hotel_gestionhabitaciones\\viewmodels\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|c:\\users\\danir\\onedrive\\desktop\\proyectohotel_danielr_ivan\\proyectohotel_danielr_ivan_\\hotel_gestionhabitaciones\\hotel_gestionhabitaciones\\viewmodels\\reservaviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|solutionrelative:hotel_gestionhabitaciones\\viewmodels\\reservaviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|c:\\users\\danir\\onedrive\\desktop\\proyectohotel_danielr_ivan\\proyectohotel_danielr_ivan_\\hotel_gestionhabitaciones\\hotel_gestionhabitaciones\\viewmodels\\viewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|solutionrelative:hotel_gestionhabitaciones\\viewmodels\\viewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|c:\\users\\danir\\onedrive\\desktop\\proyectohotel_danielr_ivan\\proyectohotel_danielr_ivan_\\hotel_gestionhabitaciones\\hotel_gestionhabitaciones\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|solutionrelative:hotel_gestionhabitaciones\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{70A9DCA5-B72D-3FE6-7D46-624566A7FA19}|Hotel_Procesador\\Hotel_Procesador.csproj|c:\\users\\danir\\onedrive\\desktop\\proyectohotel_danielr_ivan\\proyectohotel_danielr_ivan_\\hotel_gestionhabitaciones\\hotel_procesador\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{70A9DCA5-B72D-3FE6-7D46-624566A7FA19}|Hotel_Procesador\\Hotel_Procesador.csproj|solutionrelative:hotel_procesador\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{70A9DCA5-B72D-3FE6-7D46-624566A7FA19}|Hotel_Procesador\\Hotel_Procesador.csproj|c:\\users\\danir\\onedrive\\desktop\\proyectohotel_danielr_ivan\\proyectohotel_danielr_ivan_\\hotel_gestionhabitaciones\\hotel_procesador\\servicios\\procesador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{70A9DCA5-B72D-3FE6-7D46-624566A7FA19}|Hotel_Procesador\\Hotel_Procesador.csproj|solutionrelative:hotel_procesador\\servicios\\procesador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{70A9DCA5-B72D-3FE6-7D46-624566A7FA19}|Hotel_Procesador\\Hotel_Procesador.csproj|c:\\users\\danir\\onedrive\\desktop\\proyectohotel_danielr_ivan\\proyectohotel_danielr_ivan_\\hotel_gestionhabitaciones\\hotel_procesador\\models\\respuesta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{70A9DCA5-B72D-3FE6-7D46-624566A7FA19}|Hotel_Procesador\\Hotel_Procesador.csproj|solutionrelative:hotel_procesador\\models\\respuesta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{70A9DCA5-B72D-3FE6-7D46-624566A7FA19}|Hotel_Procesador\\Hotel_Procesador.csproj|c:\\users\\danir\\onedrive\\desktop\\proyectohotel_danielr_ivan\\proyectohotel_danielr_ivan_\\hotel_gestionhabitaciones\\hotel_procesador\\models\\peticionregistro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{70A9DCA5-B72D-3FE6-7D46-624566A7FA19}|Hotel_Procesador\\Hotel_Procesador.csproj|solutionrelative:hotel_procesador\\models\\peticionregistro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -43,20 +11,60 @@
       "RelativeMoniker": "D:0:0:{70A9DCA5-B72D-3FE6-7D46-624566A7FA19}|Hotel_Procesador\\Hotel_Procesador.csproj|solutionrelative:hotel_procesador\\models\\peticion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|c:\\users\\danir\\onedrive\\desktop\\proyectohotel_danielr_ivan\\proyectohotel_danielr_ivan_\\hotel_gestionhabitaciones\\hotel_gestionhabitaciones\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|solutionrelative:hotel_gestionhabitaciones\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|c:\\users\\danir\\onedrive\\desktop\\proyectohotel_danielr_ivan\\proyectohotel_danielr_ivan_\\hotel_gestionhabitaciones\\hotel_gestionhabitaciones\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|solutionrelative:hotel_gestionhabitaciones\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|c:\\users\\danir\\onedrive\\desktop\\proyectohotel_danielr_ivan\\proyectohotel_danielr_ivan_\\hotel_gestionhabitaciones\\hotel_gestionhabitaciones\\imagenes\\logo.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
-      "RelativeMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|solutionrelative:hotel_gestionhabitaciones\\imagenes\\logo.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+      "AbsoluteMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|c:\\users\\danir\\onedrive\\desktop\\proyectohotel_danielr_ivan\\proyectohotel_danielr_ivan_\\hotel_gestionhabitaciones\\hotel_gestionhabitaciones\\models\\clientereserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|solutionrelative:hotel_gestionhabitaciones\\models\\clientereserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|c:\\users\\danir\\onedrive\\desktop\\proyectohotel_danielr_ivan\\proyectohotel_danielr_ivan_\\hotel_gestionhabitaciones\\hotel_gestionhabitaciones\\viewmodels\\clienteviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|solutionrelative:hotel_gestionhabitaciones\\viewmodels\\clienteviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|c:\\users\\danir\\onedrive\\desktop\\proyectohotel_danielr_ivan\\proyectohotel_danielr_ivan_\\hotel_gestionhabitaciones\\hotel_gestionhabitaciones\\viewmodels\\habitacionviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|solutionrelative:hotel_gestionhabitaciones\\viewmodels\\habitacionviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|c:\\users\\danir\\onedrive\\desktop\\proyectohotel_danielr_ivan\\proyectohotel_danielr_ivan_\\hotel_gestionhabitaciones\\hotel_gestionhabitaciones\\viewmodels\\viewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|solutionrelative:hotel_gestionhabitaciones\\viewmodels\\viewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|c:\\users\\danir\\onedrive\\desktop\\proyectohotel_danielr_ivan\\proyectohotel_danielr_ivan_\\hotel_gestionhabitaciones\\hotel_gestionhabitaciones\\viewmodels\\reservaviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|solutionrelative:hotel_gestionhabitaciones\\viewmodels\\reservaviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|c:\\users\\danir\\onedrive\\desktop\\proyectohotel_danielr_ivan\\proyectohotel_danielr_ivan_\\hotel_gestionhabitaciones\\hotel_gestionhabitaciones\\viewmodels\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|solutionrelative:hotel_gestionhabitaciones\\viewmodels\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|c:\\users\\danir\\onedrive\\desktop\\proyectohotel_danielr_ivan\\proyectohotel_danielr_ivan_\\hotel_gestionhabitaciones\\hotel_gestionhabitaciones\\models\\habitacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|solutionrelative:hotel_gestionhabitaciones\\models\\habitacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|c:\\users\\danir\\onedrive\\desktop\\proyectohotel_danielr_ivan\\proyectohotel_danielr_ivan_\\hotel_gestionhabitaciones\\hotel_gestionhabitaciones\\models\\hotelcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|solutionrelative:hotel_gestionhabitaciones\\models\\hotelcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|c:\\users\\danir\\onedrive\\desktop\\proyectohotel_danielr_ivan\\proyectohotel_danielr_ivan_\\hotel_gestionhabitaciones\\hotel_gestionhabitaciones\\models\\peticion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|solutionrelative:hotel_gestionhabitaciones\\models\\peticion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|c:\\users\\danir\\onedrive\\desktop\\proyectohotel_danielr_ivan\\proyectohotel_danielr_ivan_\\hotel_gestionhabitaciones\\hotel_gestionhabitaciones\\models\\reserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|solutionrelative:hotel_gestionhabitaciones\\models\\reserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|c:\\users\\danir\\onedrive\\desktop\\proyectohotel_danielr_ivan\\proyectohotel_danielr_ivan_\\hotel_gestionhabitaciones\\hotel_gestionhabitaciones\\models\\respuesta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|solutionrelative:hotel_gestionhabitaciones\\models\\respuesta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|c:\\users\\danir\\onedrive\\desktop\\proyectohotel_danielr_ivan\\proyectohotel_danielr_ivan_\\hotel_gestionhabitaciones\\hotel_gestionhabitaciones\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|solutionrelative:hotel_gestionhabitaciones\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|c:\\users\\danir\\onedrive\\desktop\\proyectohotel_danielr_ivan\\proyectohotel_danielr_ivan_\\hotel_gestionhabitaciones\\hotel_gestionhabitaciones\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|solutionrelative:hotel_gestionhabitaciones\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|c:\\users\\danir\\onedrive\\desktop\\proyectohotel_danielr_ivan\\proyectohotel_danielr_ivan_\\hotel_gestionhabitaciones\\hotel_gestionhabitaciones\\views\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{042D1727-D60E-3D04-061D-B464ECA63CFC}|Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj|solutionrelative:hotel_gestionhabitaciones\\views\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     }
   ],
   "DocumentGroupContainers": [
@@ -66,7 +74,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -82,108 +90,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "RelayCommand.cs",
-              "DocumentMoniker": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\ViewModels\\RelayCommand.cs",
-              "RelativeDocumentMoniker": "Hotel_GestionHabitaciones\\ViewModels\\RelayCommand.cs",
-              "ToolTip": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\ViewModels\\RelayCommand.cs",
-              "RelativeToolTip": "Hotel_GestionHabitaciones\\ViewModels\\RelayCommand.cs",
-              "ViewState": "AgIAABQAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-29T20:25:24.271Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "ReservaViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\ViewModels\\ReservaViewModel.cs",
-              "RelativeDocumentMoniker": "Hotel_GestionHabitaciones\\ViewModels\\ReservaViewModel.cs",
-              "ToolTip": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\ViewModels\\ReservaViewModel.cs",
-              "RelativeToolTip": "Hotel_GestionHabitaciones\\ViewModels\\ReservaViewModel.cs",
-              "ViewState": "AgIAABoAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-29T20:25:14.765Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "ViewModelBase.cs",
-              "DocumentMoniker": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\ViewModels\\ViewModelBase.cs",
-              "RelativeDocumentMoniker": "Hotel_GestionHabitaciones\\ViewModels\\ViewModelBase.cs",
-              "ToolTip": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\ViewModels\\ViewModelBase.cs",
-              "RelativeToolTip": "Hotel_GestionHabitaciones\\ViewModels\\ViewModelBase.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-29T20:25:10.469Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "ReservaView.xaml",
-              "DocumentMoniker": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\Views\\ReservaView.xaml",
-              "RelativeDocumentMoniker": "Hotel_GestionHabitaciones\\Views\\ReservaView.xaml",
-              "ToolTip": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\Views\\ReservaView.xaml",
-              "RelativeToolTip": "Hotel_GestionHabitaciones\\Views\\ReservaView.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-11-29T20:24:46.65Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "App.xaml",
-              "DocumentMoniker": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\App.xaml",
-              "RelativeDocumentMoniker": "Hotel_GestionHabitaciones\\App.xaml",
-              "ToolTip": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\App.xaml",
-              "RelativeToolTip": "Hotel_GestionHabitaciones\\App.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-11-29T20:24:27.504Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "MainWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_Procesador\\MainWindow.xaml",
-              "RelativeDocumentMoniker": "Hotel_Procesador\\MainWindow.xaml",
-              "ToolTip": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_Procesador\\MainWindow.xaml",
-              "RelativeToolTip": "Hotel_Procesador\\MainWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-11-29T20:23:59.228Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Procesador.cs",
-              "DocumentMoniker": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_Procesador\\Servicios\\Procesador.cs",
-              "RelativeDocumentMoniker": "Hotel_Procesador\\Servicios\\Procesador.cs",
-              "ToolTip": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_Procesador\\Servicios\\Procesador.cs",
-              "RelativeToolTip": "Hotel_Procesador\\Servicios\\Procesador.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-29T20:23:18.035Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Respuesta.cs",
-              "DocumentMoniker": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_Procesador\\Models\\Respuesta.cs",
-              "RelativeDocumentMoniker": "Hotel_Procesador\\Models\\Respuesta.cs",
-              "ToolTip": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_Procesador\\Models\\Respuesta.cs",
-              "RelativeToolTip": "Hotel_Procesador\\Models\\Respuesta.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-29T20:23:10.354Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
               "Title": "PeticionRegistro.cs",
               "DocumentMoniker": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_Procesador\\Models\\PeticionRegistro.cs",
               "RelativeDocumentMoniker": "Hotel_Procesador\\Models\\PeticionRegistro.cs",
@@ -191,12 +98,12 @@
               "RelativeToolTip": "Hotel_Procesador\\Models\\PeticionRegistro.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-29T20:23:02.157Z",
+              "WhenOpened": "2026-11-30T08:59:33.879Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 1,
               "Title": "Peticion.cs",
               "DocumentMoniker": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_Procesador\\Models\\Peticion.cs",
               "RelativeDocumentMoniker": "Hotel_Procesador\\Models\\Peticion.cs",
@@ -204,56 +111,188 @@
               "RelativeToolTip": "Hotel_Procesador\\Models\\Peticion.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-29T20:22:45.751Z",
+              "WhenOpened": "2026-11-30T08:59:30.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ViewModelBase.cs",
+              "DocumentMoniker": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\ViewModels\\ViewModelBase.cs",
+              "RelativeDocumentMoniker": "Hotel_GestionHabitaciones\\ViewModels\\ViewModelBase.cs",
+              "ToolTip": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\ViewModels\\ViewModelBase.cs",
+              "RelativeToolTip": "Hotel_GestionHabitaciones\\ViewModels\\ViewModelBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T08:27:54.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ReservaViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\ViewModels\\ReservaViewModel.cs",
+              "RelativeDocumentMoniker": "Hotel_GestionHabitaciones\\ViewModels\\ReservaViewModel.cs",
+              "ToolTip": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\ViewModels\\ReservaViewModel.cs",
+              "RelativeToolTip": "Hotel_GestionHabitaciones\\ViewModels\\ReservaViewModel.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAswAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T08:27:47.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\ViewModels\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "Hotel_GestionHabitaciones\\ViewModels\\RelayCommand.cs",
+              "ToolTip": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\ViewModels\\RelayCommand.cs",
+              "RelativeToolTip": "Hotel_GestionHabitaciones\\ViewModels\\RelayCommand.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T08:27:42.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HabitacionViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\ViewModels\\HabitacionViewModel.cs",
+              "RelativeDocumentMoniker": "Hotel_GestionHabitaciones\\ViewModels\\HabitacionViewModel.cs",
+              "ToolTip": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\ViewModels\\HabitacionViewModel.cs",
+              "RelativeToolTip": "Hotel_GestionHabitaciones\\ViewModels\\HabitacionViewModel.cs",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T08:27:39.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ClienteViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\ViewModels\\ClienteViewModel.cs",
+              "RelativeDocumentMoniker": "Hotel_GestionHabitaciones\\ViewModels\\ClienteViewModel.cs",
+              "ToolTip": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\ViewModels\\ClienteViewModel.cs",
+              "RelativeToolTip": "Hotel_GestionHabitaciones\\ViewModels\\ClienteViewModel.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T08:27:32.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\Models\\Cliente.cs",
+              "RelativeDocumentMoniker": "Hotel_GestionHabitaciones\\Models\\Cliente.cs",
+              "ToolTip": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\Models\\Cliente.cs",
+              "RelativeToolTip": "Hotel_GestionHabitaciones\\Models\\Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T08:27:28.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClienteReserva.cs",
+              "DocumentMoniker": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\Models\\ClienteReserva.cs",
+              "RelativeDocumentMoniker": "Hotel_GestionHabitaciones\\Models\\ClienteReserva.cs",
+              "ToolTip": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\Models\\ClienteReserva.cs",
+              "RelativeToolTip": "Hotel_GestionHabitaciones\\Models\\ClienteReserva.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T08:27:25.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Habitacion.cs",
+              "DocumentMoniker": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\Models\\Habitacion.cs",
+              "RelativeDocumentMoniker": "Hotel_GestionHabitaciones\\Models\\Habitacion.cs",
+              "ToolTip": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\Models\\Habitacion.cs",
+              "RelativeToolTip": "Hotel_GestionHabitaciones\\Models\\Habitacion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T08:27:23.013Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 10,
-              "Title": "AssemblyInfo.cs",
-              "DocumentMoniker": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\AssemblyInfo.cs",
-              "RelativeDocumentMoniker": "Hotel_GestionHabitaciones\\AssemblyInfo.cs",
-              "ToolTip": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\AssemblyInfo.cs",
-              "RelativeToolTip": "Hotel_GestionHabitaciones\\AssemblyInfo.cs",
+              "Title": "HotelContext.cs",
+              "DocumentMoniker": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\Models\\HotelContext.cs",
+              "RelativeDocumentMoniker": "Hotel_GestionHabitaciones\\Models\\HotelContext.cs",
+              "ToolTip": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\Models\\HotelContext.cs",
+              "RelativeToolTip": "Hotel_GestionHabitaciones\\Models\\HotelContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-29T20:22:27.71Z",
+              "WhenOpened": "2026-11-30T08:27:15.123Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 11,
-              "Title": "logo.png - PNG [256x256, 32 bits, PNG]",
-              "DocumentMoniker": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\Imagenes\\logo.png",
-              "RelativeDocumentMoniker": "Hotel_GestionHabitaciones\\Imagenes\\logo.png",
-              "ToolTip": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\Imagenes\\logo.png - PNG [256x256, 32 bits, PNG]",
-              "RelativeToolTip": "Hotel_GestionHabitaciones\\Imagenes\\logo.png - PNG [256x256, 32 bits, PNG]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
-              "WhenOpened": "2026-11-28T13:47:20.069Z",
-              "EditorCaption": " - PNG [256x256, 32 bits, PNG]"
+              "Title": "Peticion.cs",
+              "DocumentMoniker": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\Models\\Peticion.cs",
+              "RelativeDocumentMoniker": "Hotel_GestionHabitaciones\\Models\\Peticion.cs",
+              "ToolTip": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\Models\\Peticion.cs",
+              "RelativeToolTip": "Hotel_GestionHabitaciones\\Models\\Peticion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T08:27:12.365Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 12,
+              "Title": "Reserva.cs",
+              "DocumentMoniker": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\Models\\Reserva.cs",
+              "RelativeDocumentMoniker": "Hotel_GestionHabitaciones\\Models\\Reserva.cs",
+              "ToolTip": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\Models\\Reserva.cs",
+              "RelativeToolTip": "Hotel_GestionHabitaciones\\Models\\Reserva.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T08:27:09.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Respuesta.cs",
+              "DocumentMoniker": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\Models\\Respuesta.cs",
+              "RelativeDocumentMoniker": "Hotel_GestionHabitaciones\\Models\\Respuesta.cs",
+              "ToolTip": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\Models\\Respuesta.cs",
+              "RelativeToolTip": "Hotel_GestionHabitaciones\\Models\\Respuesta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T08:27:06.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\Views\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "Hotel_GestionHabitaciones\\Views\\LoginWindow.xaml",
+              "ToolTip": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\Views\\LoginWindow.xaml",
+              "RelativeToolTip": "Hotel_GestionHabitaciones\\Views\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-30T08:26:57.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\MainWindow.xaml",
               "RelativeDocumentMoniker": "Hotel_GestionHabitaciones\\MainWindow.xaml",
               "ToolTip": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\MainWindow.xaml",
               "RelativeToolTip": "Hotel_GestionHabitaciones\\MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-11-10T07:27:58.287Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\MainWindow.xaml.cs",
-              "RelativeDocumentMoniker": "Hotel_GestionHabitaciones\\MainWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\danir\\OneDrive\\Desktop\\ProyectoHotel_DanielR_Ivan\\ProyectoHotel_DanielR_Ivan_\\Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones\\MainWindow.xaml.cs",
-              "RelativeToolTip": "Hotel_GestionHabitaciones\\MainWindow.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAAWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-10T07:27:54.198Z"
+              "WhenOpened": "2026-11-30T08:26:49.784Z",
+              "EditorCaption": ""
             }
           ]
         }

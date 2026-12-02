@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Hotel_Procesador/1.0.0": {
+        "runtime": {
+          "Hotel_Procesador.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Hotel_Procesador/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,8 @@
+﻿<!-- Aplicacion 2: el procesador. Arranca directamente en su ventana principal. -->
+<Application x:Class="Hotel_Procesador.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+    </Application.Resources>
+</Application>

@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Nuevo perfil",
+    "Projects": [
+      {
+        "Path": "Hotel_Procesador\\Hotel_Procesador.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Hotel_GestionHabitaciones\\Hotel_GestionHabitaciones.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "IdPeticion": "R12-144606",
+    "FechaHora": "2026-11-28T14:46:07.0412423+01:00",
+    "TipoOperacion": "CALCULAR_PRECIO",
+    "EstadoFinal": "Correcto",
+    "Detalle": "2 noches x 40,00 \u20AC = 80,00 \u20AC",
+    "ErrorTecnico": ""
+  },
+  {
+    "IdPeticion": "R11-144617",
+    "FechaHora": "2026-11-28T14:46:17.6523317+01:00",
+    "TipoOperacion": "CALCULAR_PRECIO",
+    "EstadoFinal": "Correcto",
+    "Detalle": "1 noches x 20,00 \u20AC = 20,00 \u20AC",
+    "ErrorTecnico": ""
+  },
+  {
+    "IdPeticion": "R13-212744",
+    "FechaHora": "2026-11-29T21:27:44.3185727+01:00",
+    "TipoOperacion": "CALCULAR_PRECIO",
+    "EstadoFinal": "Correcto",
+    "Detalle": "2 noches x 30,00 \u20AC = 60,00 \u20AC",
+    "ErrorTecnico": ""
+  },
+  {
+    "IdPeticion": "R14-095646",
+    "FechaHora": "2026-11-30T09:56:46.1914789+01:00",
+    "TipoOperacion": "CALCULAR_PRECIO",
+    "EstadoFinal": "Correcto",
+    "Detalle": "35 noches x 30,00 \u20AC = 1050,00 \u20AC",
+    "ErrorTecnico": ""
+  }
+]

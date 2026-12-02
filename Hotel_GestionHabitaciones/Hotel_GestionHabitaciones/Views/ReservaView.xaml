@@ -1,0 +1,120 @@
+﻿<!--
+    VENTANA DE RESERVAS. Aqui estan los ComboBox de clave foranea (habitacion y cliente),
+    los DatePicker, el CheckBox de titular y los botones que hablan con la aplicacion 2.
+-->
+<Window x:Class="Hotel_GestionHabitaciones.Views.ReservaView"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Gestión de reservas"
+        Height="640" Width="900"
+        WindowStartupLocation="CenterOwner">
+
+    <Grid Margin="15">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Text="RESERVAS" FontSize="22" FontWeight="Bold"
+                   HorizontalAlignment="Center" Margin="0,0,0,10"/>
+
+        <GroupBox Grid.Row="1" Header="Listado de reservas" Margin="0,0,0,10">
+            <DataGrid ItemsSource="{Binding Reservas}"
+                      SelectedItem="{Binding ReservaSeleccionada, Mode=TwoWay}"
+                      AutoGenerateColumns="False" IsReadOnly="True" SelectionMode="Single"
+                      AlternatingRowBackground="#F0F8FF">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Nº" Binding="{Binding IdReserva}" Width="40"/>
+                    <!-- NumeroHabitacion, Clientes y Personas son [NotMapped] en el modelo -->
+                    <DataGridTextColumn Header="Habitación" Binding="{Binding NumeroHabitacion}" Width="*"/>
+                    <DataGridTextColumn Header="Entrada" Binding="{Binding FechaEntrada, StringFormat=dd/MM/yyyy}" Width="*"/>
+                    <DataGridTextColumn Header="Salida" Binding="{Binding FechaSalida, StringFormat=dd/MM/yyyy}" Width="*"/>
+                    <DataGridTextColumn Header="Clientes" Binding="{Binding Clientes}" Width="2*"/>
+                    <DataGridTextColumn Header="Personas" Binding="{Binding Personas}" Width="*"/>
+                    <DataGridTextColumn Header="Estado" Binding="{Binding Estado}" Width="*"/>
+                    <DataGridTextColumn Header="Precio total (€)" Binding="{Binding PrecioTotal}" Width="*"/>
+                </DataGrid.Columns>
+            </DataGrid>
+        </GroupBox>
+
+        <!-- Abajo, dos recuadros uno al lado del otro: datos de la reserva y clientes -->
+        <Grid Grid.Row="2">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <GroupBox Grid.Column="0" Header="Datos de la reserva" Margin="0,0,10,0">
+                <Grid Margin="10">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="110"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+
+                    <!-- ComboBox de CLAVE FORANEA:
+                         ItemsSource = lista de habitaciones,
+                         DisplayMemberPath = lo que se ve (el numero),
+                         SelectedValuePath = lo que se guarda (el id),
+                         SelectedValue = donde se guarda (IdHabitacion de la reserva). -->
+                    <Label Grid.Row="0" Content="Habitación:"/>
+                    <ComboBox Grid.Row="0" Grid.Column="1" ItemsSource="{Binding Habitaciones}"
+                              DisplayMemberPath="Numero" SelectedValuePath="IdHabitacion"
+                              SelectedValue="{Binding ReservaSeleccionada.IdHabitacion, Mode=TwoWay}"/>
+
+                    <Label Grid.Row="1" Content="Fecha entrada:"/>
+                    <DatePicker Grid.Row="1" Grid.Column="1"
+                                SelectedDate="{Binding ReservaSeleccionada.FechaEntrada, Mode=TwoWay}"/>
+
+                    <Label Grid.Row="2" Content="Fecha salida:"/>
+                    <DatePicker Grid.Row="2" Grid.Column="1"
+                                SelectedDate="{Binding ReservaSeleccionada.FechaSalida, Mode=TwoWay}"/>
+
+                    <Label Grid.Row="3" Content="Estado:"/>
+                    <ComboBox Grid.Row="3" Grid.Column="1" ItemsSource="{Binding Estados}"
+                              SelectedItem="{Binding ReservaSeleccionada.Estado, Mode=TwoWay}"/>
+
+                    <StackPanel Grid.Row="4" Grid.ColumnSpan="2" Orientation="Horizontal" Margin="0,8,0,0">
+                        <Button Content="Nuevo" Width="75" Command="{Binding NuevoCommand}"/>
+                        <Button Content="Guardar" Width="75" Command="{Binding GuardarCommand}"/>
+                        <Button Content="Eliminar" Width="75" Command="{Binding EliminarCommand}"/>
+                    </StackPanel>
+                </Grid>
+            </GroupBox>
+
+            <StackPanel Grid.Column="1">
+                <!-- Tabla intermedia Clientes_Reservas -->
+                <GroupBox Header="Cliente de la reserva" Margin="0,0,0,10">
+                    <StackPanel Margin="10">
+                        <ComboBox ItemsSource="{Binding Clientes}"
+                                  DisplayMemberPath="NombreCompleto" SelectedValuePath="IdCliente"
+                                  SelectedValue="{Binding IdClienteElegido, Mode=TwoWay}"/>
+                        <CheckBox Content="Es el titular de la reserva" Margin="0,0,0,8"
+                                  IsChecked="{Binding EsTitular, Mode=TwoWay}"/>
+                        <Button Content="Añadir este cliente a la reserva seleccionada" Margin="0"
+                                Command="{Binding AnadirClienteCommand}"/>
+                        <TextBlock Text="(Al crear una reserva nueva se guarda con este cliente)"
+                                   FontSize="11" Foreground="Gray" Margin="0,5,0,0"/>
+                    </StackPanel>
+                </GroupBox>
+
+                <!-- Comunicacion con la aplicacion 2 por la tuberia -->
+                <GroupBox Header="Procesador (aplicación 2)">
+                    <StackPanel Margin="10">
+                        <Button Content="Calcular precio de la reserva seleccionada"
+                                Command="{Binding CalcularPrecioCommand}"/>
+                        <Button Content="Enviar petición errónea (prueba de error técnico)" Margin="0"
+                                Command="{Binding PruebaErrorCommand}"/>
+                    </StackPanel>
+                </GroupBox>
+            </StackPanel>
+        </Grid>
+    </Grid>
+</Window>
